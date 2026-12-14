@@ -45,7 +45,7 @@ I'd rather understand how something works than just use it — so instead of `do
 
 ### Currently
 
-- 🎓 B.S., Data Science and Applications — IIT Madras *(Diploma → BSc, CGPA 8.70/10)*
+- 🎓 B.S., Data Science and Applications — IIT Madras *(Diploma → BSc)*
 - 🎓 B.Sc., Physics (Honours) — Magadh University, Bodh Gaya *(First Class)*
 - 🔭 Open to Software Engineer / Full-Stack / Backend roles — new-grad or internship
 
