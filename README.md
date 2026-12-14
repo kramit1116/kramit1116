@@ -3,7 +3,7 @@
 </div>
 
 <h3 align="center">Software Engineer building things from first principles</h3>
-<p align="center">IIT Madras · Data Science &amp; Applications · CGPA 8.70/10</p>
+<p align="center">IIT Madras · Data Science &amp; Applications </p>
 
 <br>
 
