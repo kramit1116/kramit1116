@@ -9,9 +9,15 @@
 
 <p align="center">
   <a href="https://kramit1116.me"><img src="https://img.shields.io/badge/kramit1116.me-0A0F1E?style=for-the-badge&logo=googlechrome&logoColor=E3A857" alt="Website: kramit1116.me" /></a>
-  <a href="https://www.linkedin.com/in/amit-kumar-verma-a34511273"><img src="https://img.shields.io/badge/LinkedIn-0A0F1E?style=for-the-badge&logo=linkedin&logoColor=5FBFB0" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/kramit1116"><img src="https://img.shields.io/badge/LinkedIn-0A0F1E?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nIzVGQkZCMCcgZD0nTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDloNHYxMkgzek05IDloMy44djEuN2guMDVjLjUzLTEgMS44NC0yLjA1IDMuNzktMi4wNUMyMC42IDguNjUgMjEgMTEuMiAyMSAxNC41VjIxaC00di01LjhjMC0xLjQtLjAzLTMuMi0xLjk1LTMuMi0xLjk1IDAtMi4yNSAxLjUyLTIuMjUgMy4xVjIxSDl6Jy8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  <a href="https://x.com/kramit1116"><img src="https://img.shields.io/badge/X-0A0F1E?style=for-the-badge&logo=x&logoColor=EDEFF4" alt="X" /></a>
   <a href="mailto:kramit1116@gmail.com"><img src="https://img.shields.io/badge/Email-0A0F1E?style=for-the-badge&logo=gmail&logoColor=E3A857" alt="Email" /></a>
   <a href="https://huggingface.co/kramit1116"><img src="https://img.shields.io/badge/Hugging_Face-0A0F1E?style=for-the-badge&logo=huggingface&logoColor=E3A857" alt="Hugging Face" /></a>
+  <br>
+  <a href="https://leetcode.com/u/kramit1116/"><img src="https://img.shields.io/badge/LeetCode-0A0F1E?style=flat-square&logo=leetcode&logoColor=E3A857" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/profile/kramit1116"><img src="https://img.shields.io/badge/Codeforces-0A0F1E?style=flat-square&logo=codeforces&logoColor=5FBFB0" alt="Codeforces" /></a>
+  <a href="https://www.hackerrank.com/profile/kramit1116"><img src="https://img.shields.io/badge/HackerRank-0A0F1E?style=flat-square&logo=hackerrank&logoColor=5FBFB0" alt="HackerRank" /></a>
+  <a href="https://monkeytype.com/profile/kramit1116"><img src="https://img.shields.io/badge/Monkeytype-0A0F1E?style=flat-square&logo=monkeytype&logoColor=E3A857" alt="Monkeytype" /></a>
 </p>
 
 ### About
@@ -79,3 +85,17 @@ instead of hidden. Every project and its numbers are also on **[kramit1116.me](h
 
 Full-time roles as an **ML Engineer**, **AI / LLM Engineer**, **GenAI Engineer** or **Full-Stack Engineer**.
 Coursework and IIT Madras submissions: [github.com/24f1000489](https://github.com/24f1000489).
+
+### Find me
+
+<table>
+  <tr><td>Website</td><td><a href="https://kramit1116.me">kramit1116.me</a></td></tr>
+  <tr><td>Email</td><td><a href="mailto:kramit1116@gmail.com">kramit1116@gmail.com</a></td></tr>
+  <tr><td>LinkedIn</td><td><a href="https://www.linkedin.com/in/kramit1116">linkedin.com/in/kramit1116</a></td></tr>
+  <tr><td>X</td><td><a href="https://x.com/kramit1116">@kramit1116</a></td></tr>
+  <tr><td>Hugging Face</td><td><a href="https://huggingface.co/kramit1116">huggingface.co/kramit1116</a></td></tr>
+  <tr><td>LeetCode</td><td><a href="https://leetcode.com/u/kramit1116/">leetcode.com/u/kramit1116</a></td></tr>
+  <tr><td>Codeforces</td><td><a href="https://codeforces.com/profile/kramit1116">codeforces.com/profile/kramit1116</a></td></tr>
+  <tr><td>HackerRank</td><td><a href="https://www.hackerrank.com/profile/kramit1116">hackerrank.com/profile/kramit1116</a></td></tr>
+  <tr><td>Monkeytype</td><td><a href="https://monkeytype.com/profile/kramit1116">monkeytype.com/profile/kramit1116</a></td></tr>
+</table>
