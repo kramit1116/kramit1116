@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://kramit1116.me"><img src="https://img.shields.io/badge/kramit1116.me-0A0F1E?style=for-the-badge&logo=googlechrome&logoColor=E3A857" alt="Website: kramit1116.me" /></a>
   <a href="https://www.linkedin.com/in/amit-kumar-verma-a34511273"><img src="https://img.shields.io/badge/LinkedIn-0A0F1E?style=for-the-badge&logo=linkedin&logoColor=5FBFB0" alt="LinkedIn" /></a>
   <a href="mailto:kramit1116@gmail.com"><img src="https://img.shields.io/badge/Email-0A0F1E?style=for-the-badge&logo=gmail&logoColor=E3A857" alt="Email" /></a>
   <a href="https://huggingface.co/kramit1116"><img src="https://img.shields.io/badge/Hugging_Face-0A0F1E?style=for-the-badge&logo=huggingface&logoColor=E3A857" alt="Hugging Face" /></a>
@@ -20,7 +21,7 @@ with its own KV cache and batching, a container runtime from Linux namespaces, a
 
 Then I measure it. Models are compared with a simple baseline first, every number in a README points to a results
 file in the repo, every repo runs its tests in CI, and what does not work yet is written down under **Limitations**
-instead of hidden.
+instead of hidden. Every project and its numbers are also on **[kramit1116.me](https://kramit1116.me)**.
 
 ---
 
