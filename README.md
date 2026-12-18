@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="./banner.svg" alt="Amit Kumar Verma — builds AI systems end to end, and measures them" width="100%" />
+  <img src="./banner.svg" alt="Amit Kumar Verma: builds AI systems end to end, and measures them" width="100%" />
 </div>
 
 <p align="center">
-  <b>ML Engineer · AI / LLM Engineer · GenAI Engineer · Full-Stack Engineer</b><br>
+  I build software, from the screen people use down to the parts they never see.<br>
   IIT Madras, B.S. Data Science &amp; Applications
 </p>
 
@@ -25,45 +25,41 @@
 I like to know how a system works underneath, so I build the layer most people only call: an LLM inference engine
 with its own KV cache and batching, a container runtime from Linux namespaces, an AI coding agent of my own.
 
-Then I measure it. Models are compared with a simple baseline first, every number in a README points to a results
-file in the repo, every repo runs its tests in CI, and what does not work yet is written down under **Limitations**
-instead of hidden. Every project and its numbers are also on **[kramit1116.me](https://kramit1116.me)**.
-
----
+Then I measure it, starting with a simple baseline to compare against. The nine projects in the tables below run their
+tests in CI, keep their results in the repo, and list what doesn't work yet. You can also see them on
+[kramit1116.me](https://kramit1116.me).
 
 ### LLM & AI engineering
 
 | Project | Measured |
 |---|---|
-| **[invoice-audit-agent](https://github.com/kramit1116/invoice-audit-agent)**<br>A LangGraph agent that reads invoice PDFs and scans, checks them against purchase orders, receipts and GST rules, cites the evidence for every finding, and waits for a person to approve. MCP tools, prompt-injection test set, local llama.cpp model or Claude. | With Claude Haiku reading: **98.0%** of injected errors found, **6.7** false alarms per 100 clean invoices, on 150 invoices in layouts it never saw |
-| **[llm-inference-engine](https://github.com/kramit1116/llm-inference-engine)**<br>An LLM inference engine from scratch in PyTorch: KV cache, continuous batching, paged KV, prefix caching, int8 / int4 quantization, speculative decoding, an OpenAI-compatible server. | Prefix caching: p50 time to first token **6.2 s → 0.16 s**. int4: **1,447 → 364 MB**. Logits match 🤗 transformers within **1.5e-4** |
-| **[mcp-gateway](https://github.com/kramit1116/mcp-gateway)**<br>A security gateway between AI agents and MCP tool servers: OAuth 2.1, deny-by-default policy, human approval for risky calls, tamper-evident audit log. | **13 of 15** attack scenarios stopped (the other 2 documented), **0 of 100** normal calls blocked, about **6.5 ms** added at p50 |
-| **[agent-trace-evals](https://github.com/kramit1116/agent-trace-evals)**<br>Self-hosted OpenTelemetry tracing for AI agents, evaluations with confidence intervals, and a statistical release gate that runs as a GitHub Action. | **0 of 68,400** acknowledged spans lost across 20 SIGKILLs under load. **11,489** spans/s ingest |
+| **[invoice-audit-agent](https://github.com/kramit1116/invoice-audit-agent)**<br>A LangGraph agent that reads invoice PDFs and scans and checks them against purchase orders, receipts and GST rules. It cites evidence for every finding, then waits for a person to approve. Has MCP tools and a prompt-injection test set, and runs on Claude or a local llama.cpp model. | With Claude Haiku reading, it found 98.0% of injected errors and raised 6.7 false alarms per 100 clean invoices. Tested on 150 invoices in layouts it had never seen. |
+| **[llm-inference-engine](https://github.com/kramit1116/llm-inference-engine)**<br>An LLM server written from scratch in PyTorch, with an OpenAI-compatible API. Has continuous batching, a paged KV cache, prefix caching, int8 and int4 quantization, and speculative decoding. | Prefix caching cut median time to first token from 6.2 s to 0.16 s. int4 took the model from 1,447 MB to 364 MB. Logits match 🤗 transformers within 1.5e-4. |
+| **[mcp-gateway](https://github.com/kramit1116/mcp-gateway)**<br>Sits between AI agents and MCP tool servers. It denies any call the policy doesn't allow, asks a person about risky ones, and keeps an audit log that shows tampering. Uses OAuth 2.1. | Stopped 13 of 15 attack scenarios; the README explains the two it doesn't. Blocked 0 of 100 normal calls and added about 6.5 ms at the median. |
+| **[agent-trace-evals](https://github.com/kramit1116/agent-trace-evals)**<br>Self-hosted OpenTelemetry tracing for AI agents, plus a GitHub Action that blocks a release when its scores are worse by more than a set margin and the data backs that up. | Lost 0 of 68,400 acknowledged spans when I killed it 20 times under load. Takes in 11,489 spans a second. |
 
 ### ML systems & MLOps
 
 | Project | Measured |
 |---|---|
-| **[realtime-fraud-detection](https://github.com/kramit1116/realtime-fraud-detection)**<br>Streaming card-fraud scoring: features computed in Kafka, LightGBM, MLflow registry, drift monitoring, retraining, canary release and automatic rollback, an analyst queue. | PR-AUC **0.81** vs **0.19** for rules. When the fraud pattern shifts, the release loop loses **171,122 USD** vs **396,311 USD** without retraining (simulated payments) |
-| **[defect-inspection-service](https://github.com/kramit1116/defect-inspection-service)**<br>A CPU segmentation service: a SegFormer-B5 ensemble distilled into a 27.5 MB ONNX model, shadow and canary releases, drift monitoring, a labelling UI, Kubernetes with KEDA autoscaling on queue depth. | Keeps about **92%** of the teacher's score. **22.1** images/s on 4 vCPUs. [Model on 🤗](https://huggingface.co/kramit1116/defect-inspection-student) |
-| **[two-stage-recommender](https://github.com/kramit1116/two-stage-recommender)**<br>Two-tower retrieval and ranking for short video on KuaiRand-Pure, judged on its random-exposure data with bootstrap intervals and off-policy estimates. | recall@50 **0.0141** vs **0.0126** for popularity, reported as the small win it is |
+| **[realtime-fraud-detection](https://github.com/kramit1116/realtime-fraud-detection)**<br>Scores card payments as they stream through Kafka, using LightGBM. It watches for drift, retrains, tries the new model on part of the traffic and rolls back if it does worse. Analysts get a queue of alerts to review. | PR-AUC 0.81, against 0.19 for rules. When the fraud pattern shifted, it lost 171,122 USD, against 396,311 USD without retraining (simulated payments). |
+| **[defect-inspection-service](https://github.com/kramit1116/defect-inspection-service)**<br>Marks defects in product photos on a CPU. A SegFormer-B5 ensemble is distilled into a 27.5 MB ONNX model, with drift monitoring, canary releases and a UI for labelling new photos. On Kubernetes it scales with the length of the queue. | The small model keeps about 92% of the ensemble's score and handles 22.1 images a second on 4 vCPUs. [Model on 🤗](https://huggingface.co/kramit1116/defect-inspection-student) |
+| **[two-stage-recommender](https://github.com/kramit1116/two-stage-recommender)**<br>Picks short videos in two steps, two-tower retrieval and then ranking. Trained on KuaiRand-Pure and judged on the part of it where videos were shown at random. | recall@50 of 0.0141, against 0.0126 for just showing what's popular. The gap is small and not clearly established. |
 
 ### Full stack & real time
 
 | Project | Measured |
 |---|---|
-| **[incident-room](https://github.com/kramit1116/incident-room)**<br>A live workspace for handling an outage: Yjs CRDT editing that works offline, presence, replay to any moment, signed alert webhooks, Postgres row-level security. | p95 edit propagation **227 ms** with 100 editors. **34** real-browser end-to-end checks |
-| **[job-market-radar](https://github.com/kramit1116/job-market-radar)**<br>Collects postings from four official job APIs, extracts skills, seniority and location, and offers trends, hybrid search and a skill-gap check against a CV that never leaves the browser. | **4,609** distinct postings. Hybrid search nDCG@10 **0.71** vs **0.61** for keyword |
+| **[incident-room](https://github.com/kramit1116/incident-room)**<br>A shared document for handling an outage. It keeps working offline (Yjs CRDT), can replay the incident to any moment, and takes alerts from signed webhooks. Postgres row-level security keeps each team's data separate. | With 100 people editing at once, 95% of edits arrived within 227 ms. 34 end-to-end checks in a real browser. |
+| **[job-market-radar](https://github.com/kramit1116/job-market-radar)**<br>Collects postings from four official job APIs, pulls out the skills, seniority and location, and shows trends. You can check your CV for missing skills, and it never leaves your browser. | 4,609 distinct postings. Hybrid search scores 0.71 nDCG@10, against 0.61 for keyword search. |
 
 ### Earlier work
 
-- **[HyprClaw](https://github.com/kramit1116/HyprClaw)** — a terminal AI coding agent (TypeScript, Bun, Vercel AI SDK); every file change is shown as a diff and goes through `pending → approved → executed`. Also runs as a Telegram bot.
-- **[mini-docker](https://github.com/kramit1116/mini-docker)** — a container runtime in Bash with no Docker daemon: 6 kernel namespaces, `pivot_root`, cgroup limits.
-- **[Placement Portal](https://github.com/kramit1116/Placement-Portal-V1)** — a three-role placement platform, Flask/SQLite in v1, Vue.js, Celery and Redis in v2. Graded S in both of IIT Madras's Modern Application Development courses.
-- **[Comment Category Prediction](https://github.com/kramit1116/MLP-Project)** — TF-IDF + LightGBM text classifier, 0.834 macro-F1 on an imbalanced 4-class dataset.
-- **[ClimateMind](https://climate-mind.vercel.app/)** — climate data visualization with a policy simulator and a 3D Earth view.
-
----
+- [HyprClaw](https://github.com/kramit1116/HyprClaw) is an AI coding agent for the terminal, written in TypeScript with Bun and the Vercel AI SDK. It shows each file change as a diff and waits for a yes. It also runs as a Telegram bot.
+- [mini-docker](https://github.com/kramit1116/mini-docker) is a container runtime in Bash, with no Docker daemon. It uses 6 kernel namespaces, `pivot_root` and cgroup limits.
+- [Placement Portal](https://github.com/kramit1116/Placement-Portal-V1) runs campus placements for students, companies and admins. I built it twice, first in Flask and SQLite, then with Vue.js, Celery and Redis, and got an S in both of IIT Madras's Modern Application Development courses.
+- [Comment Category Prediction](https://github.com/kramit1116/MLP-Project) sorts comments into four categories with TF-IDF and LightGBM. 0.834 macro-F1 on an imbalanced dataset.
+- [ClimateMind](https://climate-mind.vercel.app/) puts climate data on a 3D Earth, with a simulator for trying out policies.
 
 ### Tools I use
 
@@ -78,24 +74,7 @@ instead of hidden. Every project and its numbers are also on **[kramit1116.me](h
 
 ### Education
 
-- 🎓 **B.S., Data Science and Applications** — IIT Madras *(Diploma → BSc)*
-- 🎓 **B.Sc., Physics (Honours)** — Magadh University, Bodh Gaya *(First Class)*
+- B.S., Data Science and Applications, IIT Madras (Diploma → BSc)
+- B.Sc., Physics (Honours), Magadh University, Bodh Gaya (First Class)
 
-### Open to
-
-Full-time roles as an **ML Engineer**, **AI / LLM Engineer**, **GenAI Engineer** or **Full-Stack Engineer**.
-Coursework and IIT Madras submissions: [github.com/24f1000489](https://github.com/24f1000489).
-
-### Find me
-
-<table>
-  <tr><td>Website</td><td><a href="https://kramit1116.me">kramit1116.me</a></td></tr>
-  <tr><td>Email</td><td><a href="mailto:kramit1116@gmail.com">kramit1116@gmail.com</a></td></tr>
-  <tr><td>LinkedIn</td><td><a href="https://www.linkedin.com/in/kramit1116">linkedin.com/in/kramit1116</a></td></tr>
-  <tr><td>X</td><td><a href="https://x.com/kramit1116">@kramit1116</a></td></tr>
-  <tr><td>Hugging Face</td><td><a href="https://huggingface.co/kramit1116">huggingface.co/kramit1116</a></td></tr>
-  <tr><td>LeetCode</td><td><a href="https://leetcode.com/u/kramit1116/">leetcode.com/u/kramit1116</a></td></tr>
-  <tr><td>Codeforces</td><td><a href="https://codeforces.com/profile/kramit1116">codeforces.com/profile/kramit1116</a></td></tr>
-  <tr><td>HackerRank</td><td><a href="https://www.hackerrank.com/profile/kramit1116">hackerrank.com/profile/kramit1116</a></td></tr>
-  <tr><td>Monkeytype</td><td><a href="https://monkeytype.com/profile/kramit1116">monkeytype.com/profile/kramit1116</a></td></tr>
-</table>
+My IIT Madras coursework is at [github.com/24f1000489](https://github.com/24f1000489).
