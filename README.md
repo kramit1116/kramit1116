@@ -25,7 +25,7 @@
 I like to know how a system works underneath, so I build the layer most people only call: an LLM inference engine
 with its own KV cache and batching, a container runtime from Linux namespaces, an AI coding agent of my own.
 
-Then I measure it, starting with a simple baseline to compare against. The nine projects in the tables below run their
+Then I measure it, starting with a simple baseline to compare against. The eleven projects in the tables below run their
 tests in CI, keep their results in the repo, and list what doesn't work yet. You can also see them on
 [kramit1116.me](https://kramit1116.me).
 
@@ -45,6 +45,8 @@ tests in CI, keep their results in the repo, and list what doesn't work yet. You
 | **[realtime-fraud-detection](https://github.com/kramit1116/realtime-fraud-detection)**<br>Scores card payments as they stream through Kafka, using LightGBM. It watches for drift, retrains, tries the new model on part of the traffic and rolls back if it does worse. Analysts get a queue of alerts to review. | PR-AUC 0.81, against 0.19 for rules. When the fraud pattern shifted, it lost 171,122 USD, against 396,311 USD without retraining (simulated payments). |
 | **[defect-inspection-service](https://github.com/kramit1116/defect-inspection-service)**<br>Marks defects in product photos on a CPU. A SegFormer-B5 ensemble is distilled into a 27.5 MB ONNX model, with drift monitoring, canary releases and a UI for labelling new photos. On Kubernetes it scales with the length of the queue. | The small model keeps about 92% of the ensemble's score and handles 22.1 images a second on 4 vCPUs. [Model on 🤗](https://huggingface.co/kramit1116/defect-inspection-student) |
 | **[two-stage-recommender](https://github.com/kramit1116/two-stage-recommender)**<br>Picks short videos in two steps, two-tower retrieval and then ranking. Trained on KuaiRand-Pure and judged on the part of it where videos were shown at random. | recall@50 of 0.0141, against 0.0126 for just showing what's popular. The gap is small and not clearly established. |
+| **[lowres-speech-recognition](https://github.com/kramit1116/lowres-speech-recognition)**<br>Whisper-small fine-tuned with LoRA for Magahi, on 40 hours of speech from one dialect. No speaker or sentence is shared between training and test. Includes a recording page that asks for consent first. | Word error rate of 35.8%, against 92.5% before training. It's 23% on the dialect it was trained on and 58% on the one it does worst on. |
+| **[small-model-training](https://github.com/kramit1116/small-model-training)**<br>Tests whether a small fine-tuned model can beat a large prompted one at reading GST invoices. Qwen3.5-0.8B with LoRA and DPO, against Claude Sonnet 5.5 with three examples. | It can't. On layouts it had never seen, the small model got 0% to 14% of invoices fully right over six training runs. Claude got 87.3%. |
 
 ### Full stack & real time
 
