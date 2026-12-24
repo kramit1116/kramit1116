@@ -67,7 +67,7 @@ No account needed. The apps have one-click demo logins, and their data starts fr
 | **[Smart MCQ solver](https://smart-mcq-solver.vercel.app)**<br>A model scored 0.998 out of 1 on five-option questions. This is how I found out that it had seen most of them before. | [code](https://github.com/kramit1116/smart-mcq-solver) |
 | **[Job market radar](https://job-market-radar-nine.vercel.app)**<br>Which skills do employers ask for, and which ones does a CV miss? The demo uses made-up postings. FastAPI, Next.js and PostgreSQL. | [code](https://github.com/kramit1116/job-market-radar) |
 | **[Comment sorter](https://comment-sorter.vercel.app)**<br>Sorts comments into four categories and marks the words that decided. The full LightGBM model has a macro-F1 of 0.834. | [code](https://github.com/kramit1116/comment-category-prediction) |
-| **[ClimateMind](https://climate-mind.vercel.app/)**<br>Climate data on a 3D Earth, with a simulator for trying out policies. | |
+| **[ClimateMind](https://climatemind.vercel.app)**<br>A room with ten doors. Each is an excuse about the climate, and the room asks back until it shuts. Around it, real data for every country since 1960. Next.js and D3. | |
 
 ### Earlier work
 
