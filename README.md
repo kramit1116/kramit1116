@@ -65,6 +65,7 @@ No account needed. The apps have one-click demo logins, and their data starts fr
 | **[Appointment book](https://hospital-appointments-theta.vercel.app)**<br>A hospital's bookings, seen by patients, doctors and the front desk. Flask and PostgreSQL. | [code](https://github.com/kramit1116/hospital-management-system) |
 | **[Grocery](https://grocery-sigma-virid.vercel.app)**<br>A small kirana shop with a basket, bills and a shopkeeper's side. Flask and PostgreSQL. | [code](https://github.com/kramit1116/grocery-web-app) |
 | **[Smart MCQ solver](https://smart-mcq-solver.vercel.app)**<br>A model scored 0.998 out of 1 on five-option questions. This is how I found out that it had seen most of them before. | [code](https://github.com/kramit1116/smart-mcq-solver) |
+| **[Job market radar](https://job-market-radar-nine.vercel.app)**<br>Which skills do employers ask for, and which ones does a CV miss? The demo uses made-up postings. FastAPI, Next.js and PostgreSQL. | [code](https://github.com/kramit1116/job-market-radar) |
 | **[Comment sorter](https://comment-sorter.vercel.app)**<br>Sorts comments into four categories and marks the words that decided. The full LightGBM model has a macro-F1 of 0.834. | [code](https://github.com/kramit1116/comment-category-prediction) |
 | **[ClimateMind](https://climate-mind.vercel.app/)**<br>Climate data on a 3D Earth, with a simulator for trying out policies. | |
 
