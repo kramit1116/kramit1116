@@ -25,7 +25,7 @@
 I like to know how a system works underneath, so I build the layer most people only call: an LLM inference engine
 with its own KV cache and batching, a container runtime from Linux namespaces, an AI coding agent of my own.
 
-Then I measure it, starting with a simple baseline to compare against. The eleven projects in the tables below run their
+Then I measure it, starting with a simple baseline to compare against. The eleven projects in the first three tables run their
 tests in CI, keep their results in the repo, and list what doesn't work yet. You can also see them on
 [kramit1116.me](https://kramit1116.me).
 
@@ -55,13 +55,23 @@ tests in CI, keep their results in the repo, and list what doesn't work yet. You
 | **[incident-room](https://github.com/kramit1116/incident-room)**<br>A shared document for handling an outage. It keeps working offline (Yjs CRDT), can replay the incident to any moment, and takes alerts from signed webhooks. Postgres row-level security keeps each team's data separate. | With 100 people editing at once, 95% of edits arrived within 227 ms. 34 end-to-end checks in a real browser. |
 | **[job-market-radar](https://github.com/kramit1116/job-market-radar)**<br>Collects postings from four official job APIs, pulls out the skills, seniority and location, and shows trends. You can check your CV for missing skills, and it never leaves your browser. | 4,609 distinct postings. Hybrid search scores 0.71 nDCG@10, against 0.61 for keyword search. |
 
+### Open one in the browser
+
+No account needed. The apps have one-click demo logins, and their data starts fresh every night.
+
+| | |
+|---|---|
+| **[Placement Portal](https://placement-portal-v2-five.vercel.app)**<br>One campus placement season for students, companies and the placement office. Vue.js, Flask and Celery. | [code](https://github.com/kramit1116/Placement-Portal-V2) · [first version](https://placement-portal-v1-omega.vercel.app) · [its code](https://github.com/kramit1116/Placement-Portal-V1) |
+| **[Appointment book](https://hospital-appointments-theta.vercel.app)**<br>A hospital's bookings, seen by patients, doctors and the front desk. Flask and PostgreSQL. | [code](https://github.com/kramit1116/hospital-management-system) |
+| **[Grocery](https://grocery-sigma-virid.vercel.app)**<br>A small kirana shop with a basket, bills and a shopkeeper's side. Flask and PostgreSQL. | [code](https://github.com/kramit1116/grocery-web-app) |
+| **[Smart MCQ solver](https://smart-mcq-solver.vercel.app)**<br>A model scored 0.998 out of 1 on five-option questions. This is how I found out that it had seen most of them before. | [code](https://github.com/kramit1116/smart-mcq-solver) |
+| **[Comment sorter](https://comment-sorter.vercel.app)**<br>Sorts comments into four categories and marks the words that decided. The full LightGBM model has a macro-F1 of 0.834. | [code](https://github.com/kramit1116/comment-category-prediction) |
+| **[ClimateMind](https://climate-mind.vercel.app/)**<br>Climate data on a 3D Earth, with a simulator for trying out policies. | |
+
 ### Earlier work
 
 - [HyprClaw](https://github.com/kramit1116/HyprClaw) is an AI coding agent for the terminal, written in TypeScript with Bun and the Vercel AI SDK. It shows each file change as a diff and waits for a yes. It also runs as a Telegram bot.
 - [mini-docker](https://github.com/kramit1116/mini-docker) is a container runtime in Bash, with no Docker daemon. It uses 6 kernel namespaces, `pivot_root` and cgroup limits.
-- [Placement Portal](https://github.com/kramit1116/Placement-Portal-V1) runs campus placements for students, companies and admins. I built it twice, first in Flask and SQLite, then with Vue.js, Celery and Redis, and got an S in both of IIT Madras's Modern Application Development courses.
-- [Comment Category Prediction](https://github.com/kramit1116/MLP-Project) sorts comments into four categories with TF-IDF and LightGBM. 0.834 macro-F1 on an imbalanced dataset.
-- [ClimateMind](https://climate-mind.vercel.app/) puts climate data on a 3D Earth, with a simulator for trying out policies.
 
 ### Tools I use
 
